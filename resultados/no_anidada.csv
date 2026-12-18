@@ -1,0 +1,5 @@
+modelo,combinaciones,mejores_parametros,AUC_no_anidada
+Regresión logística,4,{'m__C': 10},0.7566796803153908
+KNN,6,{'m__n_neighbors': 51},0.7460837827814963
+Árbol de decisión,18,"{'max_depth': 3, 'min_samples_leaf': 5}",0.7315899267898327
+Bosque aleatorio,6,"{'max_depth': 3, 'min_samples_leaf': 5}",0.7544937905090497

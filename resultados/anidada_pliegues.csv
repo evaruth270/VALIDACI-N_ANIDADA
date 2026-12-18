@@ -1,0 +1,21 @@
+modelo,pliegue_externo,mejores_parametros,AUC_interno,AUC_externo
+Regresión logística,1,{'m__C': 10},0.746921895308992,0.7920809349380777
+Regresión logística,2,{'m__C': 1},0.7686727848018171,0.7218733647305076
+Regresión logística,3,{'m__C': 0.1},0.7762726847837108,0.6797294954048898
+Regresión logística,4,{'m__C': 0.1},0.74871568265955,0.7982086406743941
+Regresión logística,5,{'m__C': 0.1},0.7515426554154455,0.7864418686336494
+KNN,1,{'m__n_neighbors': 51},0.734954113986372,0.7763823478109193
+KNN,2,{'m__n_neighbors': 19},0.7632143841821261,0.680228501657073
+KNN,3,{'m__n_neighbors': 51},0.7707790471413581,0.675004335009537
+KNN,4,{'m__n_neighbors': 51},0.7396119172864207,0.7839831401475237
+KNN,5,{'m__n_neighbors': 51},0.743631548843869,0.7978573937478046
+Árbol de decisión,1,"{'max_depth': 3, 'min_samples_leaf': 10}",0.7247270252646596,0.7587214372928659
+Árbol de decisión,2,"{'max_depth': 4, 'min_samples_leaf': 10}",0.7528590684504662,0.7119309262166406
+Árbol de decisión,3,"{'max_depth': 3, 'min_samples_leaf': 1}",0.7516185590998786,0.6502947806485174
+Árbol de decisión,4,"{'max_depth': 4, 'min_samples_leaf': 10}",0.7169517653707557,0.7551808921671934
+Árbol de decisión,5,"{'max_depth': 3, 'min_samples_leaf': 10}",0.7282106431459446,0.7478047067088164
+Bosque aleatorio,1,"{'max_depth': 6, 'min_samples_leaf': 10}",0.7508851164765142,0.7754229897087039
+Bosque aleatorio,2,"{'max_depth': 6, 'min_samples_leaf': 10}",0.7666502553599328,0.7091836734693878
+Bosque aleatorio,3,"{'max_depth': 3, 'min_samples_leaf': 10}",0.7734949218410125,0.6596584012484829
+Bosque aleatorio,4,"{'max_depth': 6, 'min_samples_leaf': 10}",0.7444838482700702,0.7853003161222339
+Bosque aleatorio,5,"{'max_depth': 6, 'min_samples_leaf': 10}",0.7447316738368314,0.8060677906568318
