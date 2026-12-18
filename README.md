@@ -30,4 +30,18 @@ python src/07_modelo_final.py
 ```
 
 ## Resultados
-(Completar después de ejecutar.)
+1123 hogares de Puno. Métrica: AUC. Ciclo externo e interno de 5 pliegues estratificados; promedio de 5 repeticiones.
+
+| Modelo | AUC un ciclo | AUC anidada | Optimismo |
+|---|---|---|---|
+| Regresión logística | 0.7566 | 0.7574 | -0.0008 |
+| Bosque aleatorio | 0.7559 | 0.7553 | 0.0005 |
+| KNN | 0.7458 | 0.7474 | -0.0016 |
+| Árbol de decisión | 0.7325 | 0.7292 | 0.0033 |
+
+![Un ciclo vs anidada](resultados/anidada_vs_no_anidada.png)
+
+## Interpretación
+- La diferencia entre un ciclo y validación anidada es muy pequeña (de -0.0016 a 0.0033 de AUC): las mallas son chicas (4 a 18 combinaciones) y hay solo 5 variables. El sesgo crece con mallas grandes.
+- Los hiperparámetros elegidos cambian entre pliegues y el AUC externo varía de 0.650 a 0.798.
+- En el modelo final, el ingreso por persona tiene el coeficiente de mayor magnitud (-1.08). Son asociaciones, no causas.
